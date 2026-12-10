@@ -1,0 +1,33 @@
+{
+  "run_type": "single_use_external_holdout",
+  "development_result_folder": "outputs/development/core37_v3_2023_2024_only",
+  "training_year": 2023,
+  "validation_year": 2024,
+  "holdout_year": 2026,
+  "holdout_scope": "Five-station Anand Vihar peer network",
+  "holdout_stations": [
+    "ANAND_VIHAR_DPCC",
+    "PATPARGANJ_DPCC",
+    "PUNJABI_BAGH_DPCC",
+    "ROHINI_DPCC",
+    "WAZIRPUR_DPCC"
+  ],
+  "fixed_peer_count": 4,
+  "fixed_threshold": 0.9,
+  "training_injection_seed": 20260928,
+  "holdout_injection_seed": 20260930,
+  "training_episodes_per_fault_severity": 100,
+  "holdout_episodes_per_fault_severity": 14,
+  "holdout_episode_density_note": "14 preserves approximately the same expected fault episodes per station as 100 episodes per severity across the original 37-station development network.",
+  "core_data_sha256": "5132c1878c740db93cc8c1111b586588831cee3e4824421a6dc3378112d8959b",
+  "holdout_data_sha256": "e8f8e5942167ecf97423fa94a37369ffd2f82762852124d7f22c81b65e1a91df",
+  "core_rows": 26304,
+  "holdout_rows": 5832,
+  "holdout_start": "2026-01-01 00:00:00",
+  "holdout_end": "2026-08-31 23:00:00",
+  "no_2026_event_preservation_claim": "No independently documented 2026 event catalogue was frozen before this run; this run reports synthetic-fault detection only.",
+  "status": "completed",
+  "injected_fault_episodes": 210,
+  "injected_fault_hours": 1548,
+  "eligible_prediction_hours": 27943
+}
