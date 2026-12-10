@@ -1,0 +1,4 @@
+event_name,start_timestamp,end_timestamp,evidence_status,evidence_link,notes
+CAQM Stage-IV Severe-Plus air-quality episode November 2023,2023-11-05 00:00:00,2023-11-18 23:00:00,INDEPENDENTLY_DOCUMENTED,https://caqm.nic.in/WriteReadData/LINKS/CAQM%20PR%20181120238795e437-0739-464a-a910-a45812119c79.pdf,Protected severe-pollution window
+CAQM Stage-IV air-quality episode November to December 2024,2024-11-17 00:00:00,2024-12-05 23:00:00,INDEPENDENTLY_DOCUMENTED,https://caqm.nic.in/WriteReadData/LINKS/CAQM%20PR%20GRAP2c3d506e-58e9-4138-8b65-ad4a032e8536.pdf,Protected severe-pollution window
+CAQM Stage-III severe air-quality episode November 2025,2025-11-11 00:00:00,2025-11-26 23:00:00,INDEPENDENTLY_DOCUMENTED,https://caqm.nic.in/WriteReadData/LINKS/bfd87d19-6f6e-4369-bed7-59710f5e742d.pdf,Protected hold-out severe-pollution window
